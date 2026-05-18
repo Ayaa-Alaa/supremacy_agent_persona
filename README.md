@@ -10,7 +10,7 @@ Persona pack untuk Hermes Agent (atau agent runtime apapun yang baca SOUL.md). K
 ### Hermes Agent (one-liner)
 
 ```bash
-curl -sL https://raw.githubusercontent.com/<owner>/supremacy_agent_persona/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/Ayaa-Alaa/supremacy_agent_persona/main/install.sh | bash
 ```
 
 Atau manual:
@@ -18,9 +18,9 @@ Atau manual:
 ```bash
 PROFILE=${HERMES_PROFILE:-agenc}
 mkdir -p ~/.hermes/profiles/$PROFILE/skills/software-development
-curl -sL https://raw.githubusercontent.com/<owner>/supremacy_agent_persona/main/SOUL.md \
+curl -sL https://raw.githubusercontent.com/Ayaa-Alaa/supremacy_agent_persona/main/SOUL.md \
   -o ~/.hermes/profiles/$PROFILE/SOUL.md
-git clone --depth 1 https://github.com/<owner>/supremacy_agent_persona /tmp/sap
+git clone --depth 1 https://github.com/Ayaa-Alaa/supremacy_agent_persona /tmp/sap
 cp -r /tmp/sap/skills/brainstorming \
   ~/.hermes/profiles/$PROFILE/skills/software-development/
 rm -rf /tmp/sap

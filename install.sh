@@ -5,8 +5,8 @@
 
 set -euo pipefail
 
-REPO_RAW="${REPO_RAW:-https://raw.githubusercontent.com/REPLACE_OWNER/supremacy_agent_persona/main}"
-REPO_GIT="${REPO_GIT:-https://github.com/REPLACE_OWNER/supremacy_agent_persona.git}"
+REPO_RAW="${REPO_RAW:-https://raw.githubusercontent.com/Ayaa-Alaa/supremacy_agent_persona/main}"
+REPO_GIT="${REPO_GIT:-https://github.com/Ayaa-Alaa/supremacy_agent_persona.git}"
 PROFILE="${HERMES_PROFILE:-agenc}"
 HERMES_HOME="${HERMES_HOME:-$HOME/.hermes}"
 PROFILE_DIR="$HERMES_HOME/profiles/$PROFILE"
